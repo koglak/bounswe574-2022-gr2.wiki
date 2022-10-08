@@ -18,7 +18,7 @@
 
 ## ✏️ Researches
 
-* [First Week Assignment](https://github.com/koglak/bounswe574-2022-gr2/wiki/First-Week-Research-Assignment)
+* [First Week Assignment]()
 
 
 
