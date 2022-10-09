@@ -18,7 +18,7 @@ Users can:
 
 * Ask questions each other
 
-* Modify contect together!
+* Modify content together!
 
 
 
