@@ -1,6 +1,6 @@
 ## 📄 Weekly Team Meeting Notes
 
-* [Week#1]()
+* [Week#1](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-1)
 
 * [Week#2]()
 
