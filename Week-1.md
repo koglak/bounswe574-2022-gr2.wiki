@@ -80,7 +80,7 @@ td
 
 Date:   05.10.2022 |  
 -- | --
-Attendees | Erdem Turhanlıoğlu, Ömer Bahar, Mert Murat Şentürk, Kardelen Oğlakcıoğlu,   Mert Can Geyik
+Attendees | Erdem Turanlıoğlu, Ömer Bahar, Mert Murat Şentürk, Kardelen Oğlakcıoğlu,   Mert Can Geyik
   |  
 Tasks | Assigned
 Repo will be cloned   (https://github.com/koglak/SWE573) |  
@@ -89,10 +89,10 @@ Priority (High Priority, Significant, Low   Priority) |  
 Effert Estimation (High Effort, Low   Effort, Medium Effort) |  
 Additional (Documentation, Test,   Deployment, Bug) |  
 Read me will be updated | (Kardelen Oğlakcıoğlu)
-Create Milestone | (Erdem Turhanlıoğlu)
+Create Milestone | (Erdem Turanlıoğlu)
 Wikipage for weekly   meetings | (Ömer Bahar)
 Create kanban board | (Murat Mert Şentürk)
-Weekly meetings will be set on   Thursday 6-7 pm | Erdem Turhanlıoğlu, Ömer Bahar, Mert Murat Şentürk, Kardelen Oğlakcıoğlu,   Mert Can Geyik
+Weekly meetings will be set on   Thursday 6-7 pm | Erdem Turanlıoğlu, Ömer Bahar, Mert Murat Şentürk, Kardelen Oğlakcıoğlu,   Mert Can Geyik
 
 
 
