@@ -12,9 +12,15 @@
 
 ## 🌏 Project Documents
 
-* [Requirements]()
+* [Requirements](https://github.com/koglak/bounswe574-2022-gr2/wiki/Requirements)
+
+* [Timing Plan]()
 
 * [Diagrams]()
+
+* [Mock Up Screens]()
+
+* [User Scenario]()
 
 ## ✏️ Researches
 
