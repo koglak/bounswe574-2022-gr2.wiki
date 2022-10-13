@@ -78,22 +78,27 @@ td
 
 
 
-Date:   05.10.2022 |  
+Meeting Minutes |   
 -- | --
-Attendees | Erdem Turanlıoğlu, Ömer Bahar, Mert Murat Şentürk, Kardelen Oğlakcıoğlu,   Mert Can Geyik
+**Date:**   05.10.2022 |
+**Duration:**   45m | 
+**Attendees** | [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Ömer Bahar](https://github.com/omerbahaar), [Murat Mert Şentürk](https://github.com/musentur), [Kardelen Oğlakcıoğlu](https://github.com/koglak/),   [Mert Can Geyik](https://github.com/bharaddur)|
   |  
-Tasks | Assigned
-Repo will be cloned   (https://github.com/koglak/SWE573) |  
-Labels | (Mert Can Geyik)
-Priority (High Priority, Significant, Low   Priority) |  
-Effert Estimation (High Effort, Low   Effort, Medium Effort) |  
-Additional (Documentation, Test,   Deployment, Bug) |  
-Read me will be updated | (Kardelen Oğlakcıoğlu)
-Create Milestone | (Erdem Turanlıoğlu)
-Wikipage for weekly   meetings | (Ömer Bahar)
-Create kanban board | (Murat Mert Şentürk)
-Weekly meetings will be set on   Thursday 6-7 pm | Erdem Turanlıoğlu, Ömer Bahar, Mert Murat Şentürk, Kardelen Oğlakcıoğlu,   Mert Can Geyik
-
+**TASKS** | **ASSIGNED TO**
+**[Repo](https://github.com/koglak/SWE573) will be cloned**   |[Mert Can Geyik](https://github.com/bharaddur)|
+**Labels** | [Mert Can Geyik](https://github.com/bharaddur)|
+*Priority (High Priority, Significant, Low   Priority)* |  
+*Effort Estimation (High Effort, Low   Effort, Medium Effort)* |  
+*Additional (Documentation, Test,   Deployment, Bug)* |  
+**Read me will be updated** | [Kardelen Oğlakcıoğlu](https://github.com/koglak/)
+**Create Milestone** | [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu)
+**Wikipage for weekly meetings** | [Ömer Bahar](https://github.com/omerbahaar)
+**Create kanban board** | [Murat Mert Şentürk](https://github.com/musentur)
+|  
+**DISCUSSED** | 
+Weekly meetings will be set on   Thursday 6-7 pm | All
+Repo which will be cloned is determined. | All
+Milestones and labels are determined. | All
 
 
 </body>
