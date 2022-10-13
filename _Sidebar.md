@@ -12,6 +12,8 @@
 
 ## 🌏 Project Documents
 
+* [Base Requirements](https://github.com/koglak/bounswe574-2022-gr2/wiki/Base-Requirements)
+
 * [Requirements](https://github.com/koglak/bounswe574-2022-gr2/wiki/Requirements)
 
 * [Timing Plan]()
