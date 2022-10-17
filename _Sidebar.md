@@ -2,7 +2,7 @@
 
 * [Week#1](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-1)
 
-* [Week#2]()
+* [Week#2](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-2)
 
 * [Week#3]()
 
