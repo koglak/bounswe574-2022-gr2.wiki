@@ -13,8 +13,10 @@
 8. Events page shall display to selection on sidebar as Past Events and Upcoming Events
 
 
-### SPACE TEXTUAL CONTENTS
+***
+
 **Team Member:** [Mert Can Geyik](https://github.com/bharaddur)
+### SPACE TEXTUAL CONTENTS
 1.	Users shall be able to post video as content in the space.
 2.	While user is creating textual post, the system shall provide a text editor.
 3.	While user is creating textual content, the system shall restrict title of content as 50 characters.
@@ -37,6 +39,8 @@
 6.	If new quiz is published same day or one day before, the system shall display an icon (new) near to quiz title.
 7.	If space owner or collaborative member of space published a quiz, the system shall not allow to add new questions or delete questions from quiz.
 
+***
+
 **Team Member:** [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu)
 ### CASE STUDIES
 1.	User shall be able to add comment and mandatory file to post for case study.
@@ -58,6 +62,8 @@
 17.	User shall be able to sort case studies based on ascending/descending date.
 18.	User shall be able to filter case studies based on key word of title.
 19.	The system shall display number of people who published a post for the case study.
+
+***
 
 **Team Member:** [Kardelen Oğlakcıoğlu](https://github.com/koglak/)
 ### EVENTS
@@ -83,6 +89,8 @@
 20.	User shall be able to ask questions under the event.
 21.	User shall be able to answer questions under the event.
 
+***
+
 **Team Member:** [Ömer Bahar](https://github.com/omerbahaar)
 ### PROFILE PAGE
 1.	User shall be able to edit his/her nick name.
@@ -102,6 +110,8 @@
 15.	The system shall display list of events that user attended.
 16.	The system shall list the list of events based on date.
 17.	The system shall show weekly increasement percentage of enrolled users near to space.
+
+***
 
 **Team Member:** [Murat Mert Şentürk](https://github.com/musentur)
 ### HOME PAGE
