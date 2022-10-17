@@ -6,9 +6,15 @@
 1.	The system shall show textual content as default.
 2.	The system shall show textual content side bar as default.
 3.	The system shall show 3 links: Textual Content, Quiz, Case Study
+4. When user clicks on Quiz, the system shall route to Quiz Page.
+5. When user clicks on Events, the system shall route to Events Page.
+6. When user clicks on Case-Study, the system shall route to Case-Study Page.
+7. When user clicks on Content, the system shall route to Content Page.
+8. Events page shall display to selection on sidebar as Past Events and Upcoming Events
 
-## TEAM MEMBER 1: MERT CAN GEYİK
+
 ### SPACE TEXTUAL CONTENTS
+**Team Member:** [Mert Can Geyik](https://github.com/bharaddur)
 1.	Users shall be able to post video as content in the space.
 2.	While user is creating textual post, the system shall provide a text editor.
 3.	While user is creating textual content, the system shall restrict title of content as 50 characters.
@@ -31,7 +37,7 @@
 6.	If new quiz is published same day or one day before, the system shall display an icon (new) near to quiz title.
 7.	If space owner or collaborative member of space published a quiz, the system shall not allow to add new questions or delete questions from quiz.
 
-## TEAM MEMBER 2: ERDEM TURANLIOĞLU
+**Team Member:** [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu)
 ### CASE STUDIES
 1.	User shall be able to add comment and mandatory file to post for case study.
 2.	While user is creating case-study, user shall be able to determine due date of case study.
@@ -53,7 +59,7 @@
 18.	User shall be able to filter case studies based on key word of title.
 19.	The system shall display number of people who published a post for the case study.
 
-## TEAM MEMBER 3: KARDELEN OĞLAKCIOĞLU
+**Team Member:** [Kardelen Oğlakcıoğlu](https://github.com/koglak/)
 ### EVENTS
 1.	While user is creating an event, user shall be able to add location from google map.
 2.	While user is creating an event, user shall be able to add zoom link instead of google map location.
@@ -77,7 +83,7 @@
 20.	User shall be able to ask questions under the event.
 21.	User shall be able to answer questions under the event.
 
-## TEAM MEMBER 4: ÖMER BAHAR 
+**Team Member:** [Ömer Bahar](https://github.com/omerbahaar)
 ### PROFILE PAGE
 1.	User shall be able to edit his/her nick name.
 2.	User shall be able to give website link under profile block.
@@ -97,7 +103,7 @@
 16.	The system shall list the list of events based on date.
 17.	The system shall show weekly increasement percentage of enrolled users near to space.
 
-## TEAM MEMBER 5: MURAT MERT ŞENTÜRK
+**Team Member:** [Murat Mert Şentürk](https://github.com/musentur)
 ### HOME PAGE
 1.	The system shall display top 5 most enrolled spaces. (space popularity)
 2.	The system shall display top 5 most taken quizzes.
