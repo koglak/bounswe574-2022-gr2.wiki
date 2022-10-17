@@ -16,7 +16,7 @@
 
 * [Requirements](https://github.com/koglak/bounswe574-2022-gr2/wiki/Requirements)
 
-* [Timing Plan]()
+* [Timing Plan](https://github.com/koglak/bounswe574-2022-gr2/wiki/Timing)
 
 * [Diagrams]()
 
