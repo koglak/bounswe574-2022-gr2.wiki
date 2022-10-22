@@ -22,7 +22,7 @@
 
 * [Mock Up Screens](https://github.com/koglak/bounswe574-2022-gr2/wiki/MockUp-Screens)
 
-* [User Scenario]()
+* [User Scenario](https://github.com/koglak/bounswe574-2022-gr2/wiki/User-Scenario)
 
 ## ✏️ Researches
 
