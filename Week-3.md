@@ -87,6 +87,7 @@ Requirements initial split   among team members | [Sabahattin Erdem Turanlıoğl
 User-related top5 contents will be showed at main page. | [Murat Mert   Şentürk](https://github.com/musentur)
 Prepared mock-up screens have been discussed by team and editted accordingly. | [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Ömer   Bahar](https://github.com/omerbahaar), [Murat Mert   Şentürk](https://github.com/musentur), [Kardelen   Oğlakcıoğlu](https://github.com/koglak/),     [Mert Can Geyik](https://github.com/bharaddur)
 Weekly at least 4 requirement will be completed. | [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Ömer   Bahar](https://github.com/omerbahaar), [Murat Mert   Şentürk](https://github.com/musentur), [Kardelen   Oğlakcıoğlu](https://github.com/koglak/),     [Mert Can Geyik](https://github.com/bharaddur)
+2 weeks later, branches will be merged to check conflicts.| [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Ömer   Bahar](https://github.com/omerbahaar), [Murat Mert   Şentürk](https://github.com/musentur), [Kardelen   Oğlakcıoğlu](https://github.com/koglak/),     [Mert Can Geyik](https://github.com/bharaddur)
 
 
 
