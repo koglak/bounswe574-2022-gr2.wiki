@@ -5,6 +5,9 @@
 
 ## Quiz Page
 
+Mert is a member of “Beer Brewing” space. He joined this space in order to gain some knowledge related to beer brewing. And he wants to test his knowledge. When he clicked on the space he will see the quizzes which were created by the collaborators/owners of the space. He will be able to click on these quizzes and take them whenever he wants to test his knowledge on the subject. When he click on the desired quiz he will see the questions and the answers(4 options) and after finishing the quiz he will click on “submit” button and he will be able to see his score and how many questions that he answered right or wrong. When he roll back to the space he will be able to see taken exams and their grade.
+
+
 ## Case Study Page
 
 Erdem is a member of "3D Printing" space. When he has joined to the space, he can able to view of case-studies that have been created. The studies are categorized according to release date, due date and effort spent and they are respectively; "Newly Open", "In-progress", "Closed". 
