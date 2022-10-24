@@ -12,4 +12,4 @@
 
 ## Events Page
 
-![image](https://user-images.githubusercontent.com/24697147/197360988-feb5cd36-ff66-4147-be3d-d0b57d017414.png)
+![image](https://user-images.githubusercontent.com/24697147/197572461-e27447a2-7bc7-433a-89c0-3b339c31f9a1.png)
