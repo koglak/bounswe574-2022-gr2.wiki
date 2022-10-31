@@ -1,5 +1,7 @@
 
 ## Main Page 
+Mert Murat has enrolled several spaces. When Mert logins 'Main Page' lists Top 5 enrolled learning spaces by number of enrolled users. He can follow the learning space owners or unfollow the followed one. He can browse listed Learning Space pages from home page. New quizzes and case studies added to the enrolled learning spaces are listed chronologically. Mert can browse quizes, case studies and related Learning Spaces. 
+
 
 ## Profile Page
 
