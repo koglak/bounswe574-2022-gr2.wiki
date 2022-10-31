@@ -88,9 +88,9 @@
 19.	User shall be able to filter events with key word of title.
 20.	User shall be able to ask questions under the event.
 21.	User shall be able to answer questions under the event.
-22.     When user clicked event, the system shall route page to event detail.
-23.     The system 10 events at same page.
-24.     The system shall display pagination bar at bottom.
+22.  When user clicked event, the system shall route page to event detail.
+23.  The system 10 events at same page.
+24.  The system shall display pagination bar at bottom.
 
 ***
 
