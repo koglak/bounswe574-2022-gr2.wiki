@@ -81,6 +81,7 @@ td
 Main page mock up screens and requirements will be updated based on customer discussions (the top 5 lists will be unique to user) | [Murat Mert   Şentürk](https://github.com/musentur)
 Use Cases will be prepared until Milestone 4| [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Ömer   Bahar](https://github.com/omerbahaar), [Murat Mert   Şentürk](https://github.com/musentur), [Kardelen   Oğlakcıoğlu](https://github.com/koglak/),     [Mert Can Geyik](https://github.com/bharaddur)
 Docker migration issue will be solved | [Kardelen   Oğlakcıoğlu](https://github.com/koglak/),     [Mert Can Geyik](https://github.com/bharaddur)
+Read me file will be updated at another branch and merged to main to practice | [Mert Can Geyik](https://github.com/bharaddur)
   |  
 **Discussions** | **Contribution**
 Presentation of next week | [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Ömer Bahar](https://github.com/omerbahaar), [Murat Mert   Şentürk](https://github.com/musentur), [Kardelen Oğlakcıoğlu](https://github.com/koglak/), [Mert Can Geyik](https://github.com/bharaddur)
