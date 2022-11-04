@@ -18,7 +18,7 @@
 
 * [Timing Plan](https://github.com/koglak/bounswe574-2022-gr2/wiki/Timing)
 
-* [Diagrams]()
+* [Diagrams](https://github.com/koglak/bounswe574-2022-gr2/wiki/Diagrams)
 
 * [Mock Up Screens](https://github.com/koglak/bounswe574-2022-gr2/wiki/MockUp-Screens)
 
