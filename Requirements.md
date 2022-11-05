@@ -31,13 +31,11 @@
 12.	The system shall display next button at bottom of content which routes to next content.
 
 ### SPACE QUİZZES
-1.	While user is creating a quiz, user shall determine duration to complete quiz.
-2.	When user attended a quiz and time is up, the system shall save the answers and show score of users.
-3.	User shall be able to view scores of other users who took the quiz before.
-4.	Space owner and collaborative members of space shall be able to delete already created quiz.
-5.	The system shall display scores of users who took quiz before as ascending.
-6.	If new quiz is published same day or one day before, the system shall display an icon (new) near to quiz title.
-7.	If space owner or collaborative member of space published a quiz, the system shall not allow to add new questions or delete questions from quiz.
+1.	User shall be able to view scores of other users who took the quiz before.
+2.	Space owner and collaborative members of space shall be able to delete already created quiz.
+3.	The system shall display scores of users who took quiz before as ascending.
+4.	If new quiz is published same day or one day before, the system shall display an icon (new) near to quiz title.
+5.	If space owner or collaborative member of space published a quiz, the system shall not allow to add new questions or delete questions from quiz.
 
 ***
 
