@@ -116,21 +116,19 @@
 
 **Team Member:** [Murat Mert Şentürk](https://github.com/musentur)
 ### HOME PAGE
-1.	The system shall display top 5 most enrolled spaces. (space popularity)
-2.	The system shall display top 5 most taken quizzes.
-3.	The system shall display top 5 most taken case-studies.
-4.	The system shall display top 5 most followed users.
+1.	The system shall display top 5 most enrolled spaces in user's enrolled spaces. (space popularity)
+2.	The system shall display top 5 most taken quizzes user's enrolled spaces.
+3.	The system shall display top 5 most taken case-studies user's enrolled spaces.
+4.	The system shall require user login.
 5.	The system shall display website metric – number of new members of the week
 6.	The system shall display website metric – number of new spaces of the week
-7.	The system shall display website metric – number of new questions of the week
-8.	User shall be able to filter spaces based on label
-9.	When user clicked to label, the system shall display all labels.
-10.	The system shall list all created labels based on popularity
-11.	The system shall display labels in badges.
-12.	User shall be able to sort spaces based on creation time.
-13.	User shall be able to sort spaces based on popularity (enrolled user quantity)
-14.	User shall be able to sort spaces based on content quantity.
-15.	When user hovered on a space, space block shall get bigger. (css)
-16.	The system shall display an info block about website at top of screen.
+7.	The system shall display the owner of the learning space 
+8.	When user hovered on a space, space block shall get bigger. (css)
+9.	The system shall display an info block about website at top of screen.
+10.	The system shall display the owner of the top 5 most enrolled spaces.
+11.	The system shall allow users to follow/unfollow the owner of the learning spaces.
+12.	The system shall display title, picture and summary of the learning spaces.
+13.	The system shall display number of contents, quizzes and studies related to learning spaces.
+14.	The system shall display number of enrolled users to the learning space.
 
 
