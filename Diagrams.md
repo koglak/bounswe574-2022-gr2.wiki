@@ -11,3 +11,25 @@
 ## Event Details Page
 
 ![image](https://user-images.githubusercontent.com/24697147/199913313-7ca58b6e-e172-43fb-963d-fe8f8a04a37c.png)
+
+# Case-Study Pages
+
+## Use Case Diagram
+
+<img width="476" alt="UseCaseDiagram-CaseStudies" src="https://user-images.githubusercontent.com/75537017/200164555-6039f912-e8b7-401f-8517-02a984d539c6.png">
+
+## Sequence Diagram - Post Comment
+
+<img width="686" alt="SequenceDiagram-CaseStudy-PostComment" src="https://user-images.githubusercontent.com/75537017/200165211-8f47e391-ec6f-4311-a510-0a222d07ad34.png">
+
+## Sequence Diagram - Reply Comment
+
+<img width="686" alt="SequenceDiagram-CaseStudy-ReplyComment" src="https://user-images.githubusercontent.com/75537017/200165577-dc2ca74c-1d7e-4744-8926-6701eea3016d.png">
+
+## Sequence Diagram - Vote Comment
+
+<img width="686" alt="SequenceDiagram-CaseStudy-VoteComment" src="https://user-images.githubusercontent.com/75537017/200165586-65da1467-eb4d-4562-813b-60d1e6498fa1.png">
+
+
+
+
