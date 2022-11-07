@@ -1,5 +1,5 @@
 ## Main Page
-![image](https://user-images.githubusercontent.com/82764886/200367094-ec885bcb-77e3-4149-aecb-1ab5a8d6e3ff.png)
+![image](https://user-images.githubusercontent.com/82764886/200367243-de9d0655-a251-457d-855a-8ee52c60ab8a.png)
 
 
 ## Profile Page
