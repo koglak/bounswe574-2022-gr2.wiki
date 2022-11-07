@@ -1,3 +1,9 @@
+# Home Page
+
+## Use Case Diagram
+
+![Diagrams-UseCaseDiagram-CaseStudies drawio](https://user-images.githubusercontent.com/82764886/200371282-06a92e3d-801b-4903-a807-d89d71f8d7eb.png)
+
 # Events Pages
 
 ## Up Coming Events Page
