@@ -1,16 +1,6 @@
 ## Main Page
+![image](https://user-images.githubusercontent.com/82764886/200367094-ec885bcb-77e3-4149-aecb-1ab5a8d6e3ff.png)
 
-Collaborative Learning Platform
-Hello World
-MYSPACE
-LEARN
-QUESTIONS
-ACTIVITIES
-LOGOUT
-Welcome to Helloworld!
-Helloworld is an online platform where users can create new spaces to learn, discuss and develop each other. Within those spaces, users can create textual content to share their knowledge, quiz to test each other and competition by case-study feature to provide interactive environment. Enjoy!
-Top 5 Learning Spaces
-Copyright Ⓒ2022 All Right Reserved.
 
 ## Profile Page
 
