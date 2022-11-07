@@ -4,7 +4,8 @@
 ![Diagrams-UseCaseDiagram-CaseStudies drawio](https://user-images.githubusercontent.com/82764886/200375853-0fedf4e3-1d3b-4623-97a9-ad0a917f3093.png)
 
 ## Sequence Diagram
-![Diagrams-UseCaseDiagram-CaseStudies drawio](https://user-images.githubusercontent.com/82764886/200375942-3a3a87f2-ab93-4133-90fa-2178f21f48a3.png)
+![Diagrams-Sequence Diagrams drawio](https://user-images.githubusercontent.com/82764886/200376089-2775473a-53e4-49bf-bb29-0a07c2b33d75.png)
+
 
 
 # Events Pages
