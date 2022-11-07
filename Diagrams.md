@@ -1,8 +1,11 @@
 # Home Page
 
 ## Use Case Diagram
+![Diagrams-UseCaseDiagram-CaseStudies drawio](https://user-images.githubusercontent.com/82764886/200375853-0fedf4e3-1d3b-4623-97a9-ad0a917f3093.png)
 
-![Diagrams-UseCaseDiagram-CaseStudies drawio](https://user-images.githubusercontent.com/82764886/200371282-06a92e3d-801b-4903-a807-d89d71f8d7eb.png)
+## Sequence Diagram
+![Diagrams-UseCaseDiagram-CaseStudies drawio](https://user-images.githubusercontent.com/82764886/200375942-3a3a87f2-ab93-4133-90fa-2178f21f48a3.png)
+
 
 # Events Pages
 
