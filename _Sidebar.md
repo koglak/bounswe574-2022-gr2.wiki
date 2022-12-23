@@ -12,13 +12,13 @@
 
 * [Week#6](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-6)
 
-* [Week#7]()
+* [Week#7](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-7)
 
-* [Week#8]()
+* [Week#8](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-8)
 
-* [Week#9]()
+* [Week#9](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-9)
 
-* [Week#10]()
+* [Week#10](https://github.com/koglak/bounswe574-2022-gr2/wiki/Week-10)
 
 ## 🌏 Project Documents
 
