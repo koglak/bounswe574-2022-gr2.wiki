@@ -9,7 +9,8 @@
 
 ## Case-Study Page
 
-![MockUp -- Case Studies](https://user-images.githubusercontent.com/75537017/197382459-fb475f86-db14-4be4-9b24-2e730700645e.png)
+<img width="1300" alt="Case" src="https://user-images.githubusercontent.com/75537017/209668744-6e4ca89a-8dbf-407f-a1d9-5244037ac8c8.png">
+<img width="1300" alt="image" src="https://user-images.githubusercontent.com/75537017/209668843-e00e7c64-4544-4416-9729-7be38c0292ab.png">
 
 ## Events Page
 
