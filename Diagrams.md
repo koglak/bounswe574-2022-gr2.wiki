@@ -6,7 +6,7 @@
 ## Sequence Diagram
 ![Diagrams-Sequence Diagrams drawio](https://user-images.githubusercontent.com/82764886/200376089-2775473a-53e4-49bf-bb29-0a07c2b33d75.png)
 
-
+----
 
 # Events Pages
 
@@ -22,24 +22,36 @@
 
 ![image](https://user-images.githubusercontent.com/24697147/199913313-7ca58b6e-e172-43fb-963d-fe8f8a04a37c.png)
 
+-----
+
 # Case-Study Pages
 
 ## Use Case Diagram
 
-<img width="476" alt="UseCaseDiagram-CaseStudies" src="https://user-images.githubusercontent.com/75537017/200164555-6039f912-e8b7-401f-8517-02a984d539c6.png">
+<img width="344" alt="image" src="https://user-images.githubusercontent.com/75537017/209794139-b3b80c08-d7d0-4a73-9ee4-a916c1dfe3b3.png">
 
-## Sequence Diagram - Post Comment
+## Sequence Diagram - Create a case study
 
-<img width="686" alt="SequenceDiagram-CaseStudy-PostComment" src="https://user-images.githubusercontent.com/75537017/200165211-8f47e391-ec6f-4311-a510-0a222d07ad34.png">
+<img width="372" alt="image" src="https://user-images.githubusercontent.com/75537017/209794204-49726f3b-036c-43e2-b93b-024a2820a486.png">
 
-## Sequence Diagram - Reply Comment
+## Sequence Diagram - Edit a created case study
 
-<img width="686" alt="SequenceDiagram-CaseStudy-ReplyComment" src="https://user-images.githubusercontent.com/75537017/200165577-dc2ca74c-1d7e-4744-8926-6701eea3016d.png">
+<img width="374" alt="image" src="https://user-images.githubusercontent.com/75537017/209794253-af20f926-b27c-4978-aaad-fbcb0ac2d93e.png">
 
-## Sequence Diagram - Vote Comment
+## Sequence Diagram - Delete a case study
 
-<img width="686" alt="SequenceDiagram-CaseStudy-VoteComment" src="https://user-images.githubusercontent.com/75537017/200165586-65da1467-eb4d-4562-813b-60d1e6498fa1.png">
+<img width="362" alt="image" src="https://user-images.githubusercontent.com/75537017/209794308-dbca5569-30cd-4fa5-b700-93de12d6eb3d.png">
 
+## Sequence Diagram - View case-studies based on their publish date, due date
 
+<img width="361" alt="image" src="https://user-images.githubusercontent.com/75537017/209794347-502ce41c-aeea-494c-9c7b-c8d049a1d1ca.png">
+
+## Sequence Diagram - Rate a work that it is submitted
+
+<img width="363" alt="image" src="https://user-images.githubusercontent.com/75537017/209794432-e7ea24f0-ee25-45ff-8a2a-75cce3113b97.png">
+
+## Sequence Diagram - Post a comment to the related case
+
+<img width="454" alt="image" src="https://user-images.githubusercontent.com/75537017/209794519-519628ca-c0b8-4182-a4ed-2d961f1dad2e.png">
 
 
