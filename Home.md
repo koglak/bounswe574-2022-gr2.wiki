@@ -20,7 +20,22 @@ Users can:
 
 * Modify content together!
 
+----
 
+Deliverables List
+
+| Deliverables      | Link |
+| ----------- | ----------- |
+| Issues      | [Open](https://github.com/koglak/bounswe574-2022-gr2/issues), [Closed](https://github.com/koglak/bounswe574-2022-gr2/issues?q=is%3Aissue+is%3Aclosed)    |
+| Branches| [Link](https://github.com/koglak/bounswe574-2022-gr2/branches)          | 
+| Base Requirements| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/Base-Requirements)      |
+| Requirements| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/Requirements)     |
+| Mockups| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/MockUp-Screens)        |
+| User Scenarios| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/User-Scenario)           |
+| Diagrams| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/Diagrams)        |
+| Version| [Link]()        |
+| Report| [Link]()        |
+| Additional documents | [Link]()        |
 
 
 
