@@ -70,9 +70,9 @@ td
 <body link="#0563C1" vlink="#954F72">
 
 
-**Week 7 Meeting**
+**Week 8 Meeting**
 
-**Date** :   12.12.2022 |  
+**Date** :   28.11.2022 |  
 -- | --
 **Duration**: 2 hours |  
 **Attendees** | [Sabahattin Erdem Turanlıoğlu](https://github.com/turanlioglu), [Murat Mert   Şentürk](https://github.com/musentur), [Kardelen   Oğlakcıoğlu](https://github.com/koglak/),     [Mert Can Geyik](https://github.com/bharaddur)
