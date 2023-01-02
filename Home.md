@@ -33,7 +33,7 @@ Deliverables List
 | Mockups| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/MockUp-Screens)        |
 | User Scenarios| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/User-Scenario)           |
 | Diagrams| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/Diagrams)        |
-| Version| [Link]()        |
+| Version| [Link](https://github.com/koglak/bounswe574-2022-gr2/releases/tag/v0.9)        |
 | Report| [Link]()        |
 | Additional documents | [Link]()        |
 
