@@ -54,4 +54,14 @@
 
 <img width="454" alt="image" src="https://user-images.githubusercontent.com/75537017/209794519-519628ca-c0b8-4182-a4ed-2d961f1dad2e.png">
 
+---
 
+# Quiz Page
+
+## Use Case Diagram for quiz page
+
+![image](https://user-images.githubusercontent.com/24697147/210208647-3e771a66-b5f1-4e67-a4d1-b65847c8e4b5.png)
+
+## Use Case Diagram for Resource Pgae
+
+![image](https://user-images.githubusercontent.com/24697147/210208796-83ff3db7-c2e8-4584-be22-d04ba5950fae.png)
