@@ -30,6 +30,19 @@
 11.	The system shall display previous button at bottom of content which routes to previous content.
 12.	The system shall display next button at bottom of content which routes to next content.
 
+### ANNOTATIONS IN TEXTUAL CONTENT(RESOURCES):
+1. Users shall be able to create annotations for texts using their mouse selection.
+2. Users shall be able to see annotations created by other users in the textual resource
+3. Users shall be able to update annotations
+4. Users shall be able to delete annotations
+
+### ANNOTATION SERVER:
+1. The system shall communicate with web app for fetching and posting annotations
+2. The system shall only accept jsons in W3 json-ld format.
+3. The system shall be able to create, delete, update, and query annotations
+4. The system shall be available 7/24
+
+
 ### SPACE QUİZZES
 1.	User shall be able to view scores of other users who took the quiz before.
 2.	Space owner and collaborative members of space shall be able to delete already created quiz.
