@@ -34,8 +34,8 @@ Deliverables List
 | User Scenarios| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/User-Scenario)           |
 | Diagrams| [Link](https://github.com/koglak/bounswe574-2022-gr2/wiki/Diagrams)        |
 | Version| [Link](https://github.com/koglak/bounswe574-2022-gr2/releases/tag/v0.9)        |
-| Report| [Link]()        |
-| Additional documents | [Link]()        |
+| Report| [Link](https://github.com/koglak/bounswe574-2022-gr2/blob/main/deliverables/Swe574%202022%20Fall%20-%20Final%20Project%20Report.pdf)        |
+| Additional documents | [Link](https://github.com/koglak/bounswe574-2022-gr2/tree/main/deliverables)        |
 
 
 
