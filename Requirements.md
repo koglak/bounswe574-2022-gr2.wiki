@@ -116,19 +116,31 @@
 
 **Team Member:** [Murat Mert Şentürk](https://github.com/musentur)
 ### HOME PAGE
-1.	The system shall display top 5 most enrolled spaces in user's enrolled spaces. (space popularity)
-2.	The system shall display top 5 most taken quizzes user's enrolled spaces.
-3.	The system shall display top 5 most taken case-studies user's enrolled spaces.
-4.	The system shall require user login.
-5.	The system shall display website metric – number of new members of the week
-6.	The system shall display website metric – number of new spaces of the week
-7.	The system shall display the owner of the learning space 
-8.	When user hovered on a space, space block shall get bigger. (css)
-9.	The system shall display an info block about website at top of screen.
-10.	The system shall display the owner of the top 5 most enrolled spaces.
-11.	The system shall allow users to follow/unfollow the owner of the learning spaces.
-12.	The system shall display title, picture and summary of the learning spaces.
-13.	The system shall display number of contents, quizzes and studies related to learning spaces.
-14.	The system shall display number of enrolled users to the learning space.
+1.	The system shall display the learning spaces in user's enrolled spaces. 
+2.	The system shall display all learning spaces if the user is not enrolled in any learning spaces.
+3.	The system shall display all learning spaces if the user is not authenticated.
+4.	The system shall display recent 3 quizzes user's enrolled spaces.
+5. 	The system shall display recent 3 case-studies user's enrolled spaces.
+6.	The system shall display 3 recent quizzes if the user is not enrolled in any learning spaces.
+7.	The system shall display 3 recent case studies if the user is not enrolled in any learning spaces.
+8.	The system shall display 3 recent quizzes if the user is not authenticated
+9.	The system shall display 3 recent case studies if the user is not authenticated.
+10.	The system shall allow the user to browse to the displayed quizzes.
+11.	The system shall allow the user to browse to the displayed case studies.
+12.	The system shall allow the user to browse to the relevant learning space of the quiz.
+13.	The system shall allow the user to browse to the relevant learning space of the case study.
+14.	The system shall allow the user to view the creation date of the displayed quizzes.
+15.	The system shall allow the user to view the creation date of the displayed case studies.
+16.	The system shall display website metric – number of new members of the week
+17.	The system shall display website metric – number of new spaces of the week
+18.	The system shall display the owner of the learning space
+19.	When a user hovers on a space, the space block shall get bigger. (css)
+20.	The system shall display an info block about the website at top of screen.
+21.	The system shall display the owner of the displayed learning spaces.
+22.	The system shall allow users to follow/unfollow the owner of the learning spaces.
+23.	The system shall display the title,tags,rating, and picture of the learning spaces.
+24.	The system shall display a number of contents, quizzes and studies related to learning spaces.
+25.	The system shall display the number of enrolled users to the learning space.
+
 
 
